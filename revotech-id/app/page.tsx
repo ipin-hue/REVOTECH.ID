@@ -29,7 +29,7 @@ export default function Home() {
       return;
     }
     const message = `Halo Revotech ID, saya ${name}. Saya ingin konsultasi servis ${device}. Keluhan: ${problem}`;
-    window.open(`https://wa.me/${number}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    window.open(`https://wa.me/${+6285392169904}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
   }
 
   return (
